@@ -18,7 +18,8 @@ import { Providers } from "@/components/Providers";
 
 export const metadata: Metadata = {
   title: "Capturing Moment - Professional Photography Services",
-  description: "Best photography services for weddings, events, and portfolios in India.",
+  description:
+    "Best photography services for weddings, events, and portfolios in India.",
 };
 
 export default function RootLayout({
@@ -33,9 +34,7 @@ export default function RootLayout({
       >
         <Providers>
           <Navbar />
-          <main className="min-h-screen">
-            {children}
-          </main>
+          <main className="min-h-screen">{children}</main>
           <Footer />
         </Providers>
       </body>

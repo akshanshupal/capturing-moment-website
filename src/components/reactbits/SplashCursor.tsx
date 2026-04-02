@@ -77,7 +77,7 @@ export function SplashCursor({
   if (reduceMotion) return null;
 
   return (
-    <div className="pointer-events-none fixed inset-0 z-[60]">
+    <div className="pointer-events-none fixed inset-0 z-60">
       <AnimatePresence>
         {splashes.map((s) => (
           <motion.span

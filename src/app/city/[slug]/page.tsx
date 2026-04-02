@@ -1,23 +1,39 @@
 "use client";
 
 import React from "react";
-import { Typography, Button, Card, CardHeader, CardBody } from "@material-tailwind/react";
+import {
+  Typography,
+  Button,
+  Card,
+  CardHeader,
+  CardBody,
+} from "@material-tailwind/react";
 import Link from "next/link";
 import Image from "next/image";
 import { useParams } from "next/navigation";
 import { Magnetic } from "@/components/reactbits/Magnetic";
 import { Reveal } from "@/components/reactbits/Reveal";
 
-const MTTypography = Typography as unknown as React.ComponentType<Record<string, unknown>>;
-const MTButton = Button as unknown as React.ComponentType<Record<string, unknown>>;
+const MTTypography = Typography as unknown as React.ComponentType<
+  Record<string, unknown>
+>;
+const MTButton = Button as unknown as React.ComponentType<
+  Record<string, unknown>
+>;
 const MTCard = Card as unknown as React.ComponentType<Record<string, unknown>>;
-const MTCardHeader = CardHeader as unknown as React.ComponentType<Record<string, unknown>>;
-const MTCardBody = CardBody as unknown as React.ComponentType<Record<string, unknown>>;
+const MTCardHeader = CardHeader as unknown as React.ComponentType<
+  Record<string, unknown>
+>;
+const MTCardBody = CardBody as unknown as React.ComponentType<
+  Record<string, unknown>
+>;
 
 export default function CityPage() {
   const params = useParams();
   const slug = params.slug as string;
-  const city = slug ? slug.charAt(0).toUpperCase() + slug.slice(1) : "Your City";
+  const city = slug
+    ? slug.charAt(0).toUpperCase() + slug.slice(1)
+    : "Your City";
 
   return (
     <div className="min-h-screen bg-white">
@@ -33,13 +49,22 @@ export default function CityPage() {
         </div>
         <div className="relative z-10 text-center px-4">
           <Reveal>
-            <MTTypography variant="h1" color="white" className="mb-4 font-serif">
+            <MTTypography
+              variant="h1"
+              color="white"
+              className="mb-4 font-serif"
+            >
               Best Photographers in {city}
             </MTTypography>
           </Reveal>
           <Reveal delay={0.08}>
-            <MTTypography variant="lead" color="white" className="opacity-90 max-w-2xl mx-auto">
-              Capturing weddings, events, and portraits with a cinematic touch in {city}.
+            <MTTypography
+              variant="lead"
+              color="white"
+              className="opacity-90 max-w-2xl mx-auto"
+            >
+              Capturing weddings, events, and portraits with a cinematic touch
+              in {city}.
             </MTTypography>
           </Reveal>
         </div>
@@ -49,13 +74,18 @@ export default function CityPage() {
       <section className="py-20 max-w-7xl mx-auto px-4">
         <div className="text-center mb-16">
           <Reveal>
-            <MTTypography variant="h2" color="blue-gray" className="mb-4 font-serif text-gray-900">
+            <MTTypography
+              variant="h2"
+              color="blue-gray"
+              className="mb-4 font-serif text-gray-900"
+            >
               Our Services in {city}
             </MTTypography>
           </Reveal>
           <Reveal delay={0.08}>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              We bring our expert team to {city} to provide you with world-class photography services.
+              We bring our expert team to {city} to provide you with world-class
+              photography services.
             </p>
           </Reveal>
         </div>
@@ -81,7 +111,10 @@ export default function CityPage() {
             <Reveal key={idx} delay={idx * 0.08} y={16}>
               <Magnetic className="h-full">
                 <MTCard className="h-full hover:shadow-lg transition-shadow">
-                  <MTCardHeader floated={false} className="h-48 m-0 rounded-b-none relative">
+                  <MTCardHeader
+                    floated={false}
+                    className="h-48 m-0 rounded-b-none relative"
+                  >
                     <Image
                       src={service.img}
                       alt={service.title}
@@ -90,7 +123,11 @@ export default function CityPage() {
                     />
                   </MTCardHeader>
                   <MTCardBody className="text-center p-6">
-                    <MTTypography variant="h5" color="blue-gray" className="mb-2 font-serif text-gray-900">
+                    <MTTypography
+                      variant="h5"
+                      color="blue-gray"
+                      className="mb-2 font-serif text-gray-900"
+                    >
                       {service.title}
                     </MTTypography>
                     <MTTypography className="font-normal text-gray-600 mb-4">
@@ -120,13 +157,18 @@ export default function CityPage() {
       <section className="py-16 bg-primary-50 text-center">
         <div className="max-w-4xl mx-auto px-4">
           <Reveal>
-            <MTTypography variant="h3" color="blue-gray" className="mb-4 font-serif text-gray-900">
+            <MTTypography
+              variant="h3"
+              color="blue-gray"
+              className="mb-4 font-serif text-gray-900"
+            >
               Looking for a Photographer in {city}?
             </MTTypography>
           </Reveal>
           <Reveal delay={0.08}>
             <MTTypography className="mb-8 text-gray-600">
-              Contact us today to discuss your requirements and get a custom quote.
+              Contact us today to discuss your requirements and get a custom
+              quote.
             </MTTypography>
           </Reveal>
           <Reveal delay={0.14} y={10}>
